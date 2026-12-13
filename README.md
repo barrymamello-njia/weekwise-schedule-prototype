@@ -6,10 +6,13 @@ A student-built prototype that makes choosing a college schedule more visual. Se
 
 ## What you can try
 
-- Choose Computer Science, Psychology, or Finance and an applicable degree path.
-- Explore compact course options across major foundations and core areas, including art, writing, math, science, and languages.
-- Compare Early finish, Slow mornings, and Friday free calendars with distinct course colors and linked Computer Science labs.
-- Keep Plan A, B, and C alternatives, add sample advisor questions, and download or print an advisor copy.
+- Start with the animated Weekwise welcome, then choose major, degree, campus, and term on separate focused pages. The original cream/green palette, serif headings, and card styling stay consistent. Gentle blur dissolves respect reduced-motion settings, and browser Back preserves choices.
+- Choose a fictional Summer or Fall 2027 term, then build one shortlist across major foundations and core areas, including arts, writing, math, science, and languages.
+- Compare Early finish, Slow mornings, and Friday free calendars built from fixed fictional sections. Only complete options with open seats, sample eligibility, linked labs, and sufficient campus-transfer time are shown.
+- Choose Rose Hill or Lincoln Center early in setup. Active first-year sections are in person on that campus; online classes and format choices are unavailable. Inspect invented instructors, feedback, seats/waitlists, attributes, and meeting details, or lock a section without repeating the course search.
+- A red sidebar notice shows credits still needed for the 12-credit planning minimum. It disappears at 12+ credits and returns when removing courses takes the selection below that threshold. Exploring with fewer credits remains possible.
+- Conflicting section choices are disabled before selection and name the class/time they clash with. A one-click time lock keeps a class fixed; courses with no section that fits around locked classes become unavailable until a time is freed. Linked labs and campus transfers count too.
+- Save exact section sets as independent Plan A/B/C snapshots. Reopen, add sample advisor questions, and download or print an advisor copy with the saved registration details.
 - Optionally remember choices in your browser, or clear the demo data.
 
 ## Run it yourself
@@ -24,7 +27,11 @@ The hosting provider may process technical access logs. Public repository code a
 
 ## Prototype limits
 
-This is an independent student project, not affiliated with or endorsed by Fordham University. Course suggestions reference Fordham catalogue sources linked inside the app. Sections and meeting times are fictional, availability is not live, credit caps are team-supplied planning rules, and requirement labels are not a degree audit. The demo does not access university records or submit registrations. Ask your advisor to confirm an actual course plan.
+This is an independent student project, not affiliated with or endorsed by Fordham University. All interactive academic and section data is fictional: course eligibility, requirement labels, credits, term dates, instructors, ratings, seats, identifiers, and meeting times. Familiar course titles and historical catalogue links provide context, not verified current offerings. DEMO references cannot be used to register. Credit caps, the 12-credit target, and the 60-minute campus-transfer buffer are demonstration rules, not verified Fordham policies.
+
+The example profile is a first-year undergraduate with writing/math placement met and no previous psychology/statistics credit. It does not read DegreeWorks. Active plans use in-person sections on the chosen campus. Online, asynchronous, hybrid, and split-session summer options are outside this version. Historical saved online/mixed-campus copies remain available for reference and export; opening them generates new in-person options for review before updating. Generation is a bounded search, not every possible schedule or a guarantee of registration. The app cannot reserve seats, obtain advisor approval, or submit registrations.
+
+Existing saved plans from the older demo remain available as legacy snapshots. Opening one carries its course choices into the revised section system for review; updating it explicitly replaces the legacy version. New saved plans retain exact sections and term.
 
 ## Editing and checks
 
@@ -35,7 +42,7 @@ python3 refresh-policy.py
 node check.cjs
 ```
 
-The first command updates the script hash in the browser security policy. Without that update, browsers block a modified script. The checks exercise privacy behavior and startup using DOM test doubles; they are not a full browser test or penetration test.
+The first command updates the script hash in the browser security policy. Without that update, browsers block a modified script. Checks cover startup/privacy and section combinations across four degree paths and two terms, eligibility, conflicts, travel, preferences, lock recovery, exact saved sections, legacy plans, and export metadata. They use DOM test doubles; they are not a full browser test or penetration test.
 
 ## GitHub Pages
 

@@ -6,6 +6,7 @@ This repository contains only the public sample-data prototype and supporting do
 
 - No application accounts, backend, registration integration, analytics/ad scripts, external dependencies, or application-level network requests.
 - Browser saving is off for new visitors. When enabled, choices and advisor notes remain in local browser storage until removed by the clear-data control or browser settings.
+- Saved demo choices include major/degree, term, selected courses, campus/format preferences, instructor preferences, section locks, Plan A/B/C snapshots, and optional advisor notes. No real academic profile is imported; all eligibility and faculty feedback in the demo is invented.
 - Clearing is confirmed and deletes only this application's saved data. Turning off browser saving removes the persisted copy. Downloaded files, printouts, and previously shared copies remain outside the app's control.
 - Advisor notes are treated as text and HTML-escaped in exports.
 - An embedded Content Security Policy permits only the application's exact inline script hash. It blocks other scripts, inline event handlers, script network connections, objects, frames, workers, forms, and base-URL changes. Inline styles are allowed for this one-file prototype's styling and calendar positions.
